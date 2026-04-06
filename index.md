@@ -15,6 +15,13 @@ I received my BSc and MSc in computer science at Tel Aviv University.
 
 # Publications
 
+**[Decomposed Prompting Does Not Fix Knowledge Gaps, But Helps Models Say ``I Don't Know''.](https://arxiv.org/abs/2602.04853)**    
+Dhruv Madhwal, Lyuxin David Zhang, Dan Roth, <u>Tomer Wolfson</u>, Vivek Gupta.   
+Findings of the Association for Computational Linguistics (ACL) 2026. <i>In press</i>.<br>
+[<button class="button button1">Paper</button>](https://arxiv.org/abs/2602.04853)
+[<button class="button button2">Code</button>](https://github.com/dhruvmadhwal/disagreement-based-abstention)
+<br><br>
+
 **[MoNaCo: More Natural and Complex Questions for Reasoning Across Dozens of Documents.](https://arxiv.org/abs/2508.11133)**    
 <u>Tomer Wolfson</u>, Harsh Trivedi, Mor Geva, Yoav Goldberg, Dan Roth, Tushar Khot, Ashish Sabharwal, Reut Tsarfaty.   
 Volume 14 of the Transactions of the Association for Computational Linguistics (TACL) 2026, pages 23–46. <i>To be presented at ACL 2026</i>.<br>
