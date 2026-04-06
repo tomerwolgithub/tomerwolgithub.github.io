@@ -15,7 +15,7 @@ I received my BSc and MSc in computer science at Tel Aviv University.
 
 # Publications
 
-**[Decomposed Prompting Does Not Fix Knowledge Gaps, But Helps Models Say ``I Don't Know''.](https://arxiv.org/abs/2602.04853)**    
+**[Decomposed Prompting Does Not Fix Knowledge Gaps, But Helps Models Say "I Don't Know".](https://arxiv.org/abs/2602.04853)**    
 Dhruv Madhwal, Lyuxin David Zhang, Dan Roth, <u>Tomer Wolfson</u>, Vivek Gupta.   
 Findings of the Association for Computational Linguistics (ACL) 2026. <i>In press</i>.<br>
 [<button class="button button1">Paper</button>](https://arxiv.org/abs/2602.04853)
