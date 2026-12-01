@@ -25,7 +25,7 @@ ArXiv pre-print.<br>
 
 **[MoNaCo: More Natural and Complex Questions for Reasoning Across Dozens of Documents.](https://arxiv.org/abs/2508.11133)**    
 <u>Tomer Wolfson</u>, Harsh Trivedi, Mor Geva, Yoav Goldberg, Dan Roth, Tushar Khot, Ashish Sabharwal, Reut Tsarfaty.   
-Volume 14 of the Transactions of the Association for Computational Linguistics (TACL) 2026, pages 23–46. <i>To be presented at ACL 2026</i>.<br>
+Volume 14 of the Transactions of the Association for Computational Linguistics (TACL) 2026, pages 23–46. Presented at ACL 2026.<br>
 [<button class="button button1">Paper</button>](https://direct.mit.edu/tacl/article/doi/10.1162/TACL.a.64/134745/MoNaCo-More-Natural-and-Complex-Questions-for)
 [<button class="button button2">Code</button>](https://github.com/tomerwolgithub/monaco)
 [<button class="button button3">Website</button>](https://tomerwolgithub.github.io/monaco/)
@@ -60,14 +60,14 @@ ArXiv pre-print.<br>
 
 **[Decomposed Prompting Does Not Fix Knowledge Gaps, But Helps Models Say "I Don't Know".](https://arxiv.org/abs/2602.04853)**    
 Dhruv Madhwal, Lyuxin David Zhang, Dan Roth, <u>Tomer Wolfson</u>, Vivek Gupta.   
-Findings of the Association for Computational Linguistics (ACL) 2026. <i>In press</i>.<br>
+Findings of the Association for Computational Linguistics (ACL) 2026, pages 36688–36710.<br>
 [<button class="button button1">Paper</button>](https://arxiv.org/abs/2602.04853)
 [<button class="button button2">Code</button>](https://github.com/dhruvmadhwal/disagreement-based-abstention)
 <br><br>
 
 **[MoNaCo: More Natural and Complex Questions for Reasoning Across Dozens of Documents.](https://arxiv.org/abs/2508.11133)**    
 <u>Tomer Wolfson</u>, Harsh Trivedi, Mor Geva, Yoav Goldberg, Dan Roth, Tushar Khot, Ashish Sabharwal, Reut Tsarfaty.   
-Volume 14 of the Transactions of the Association for Computational Linguistics (TACL) 2026, pages 23–46. <i>To be presented at ACL 2026</i>.<br>
+Volume 14 of the Transactions of the Association for Computational Linguistics (TACL) 2026, pages 23–46. Presented at ACL 2026.<br>
 [<button class="button button1">Paper</button>](https://direct.mit.edu/tacl/article/doi/10.1162/TACL.a.64/134745/MoNaCo-More-Natural-and-Complex-Questions-for)
 [<button class="button button2">Code</button>](https://github.com/tomerwolgithub/monaco)
 [<button class="button button3">Website</button>](https://tomerwolgithub.github.io/monaco/)
@@ -76,7 +76,7 @@ Volume 14 of the Transactions of the Association for Computational Linguistics (
 
 **[EnrichIndex: Using LLMs to Enrich Retrieval Indices Offline.](https://arxiv.org/abs/2504.03598)**   
 Peter Baile Chen, <u>Tomer Wolfson</u>, Michael Cafarella, Dan Roth.   
-The Second Conference on Language Modeling (COLM) 2025. In press.<br>
+The Second Conference on Language Modeling (COLM) 2025.<br>
 [<button class="button button1">Paper</button>](https://arxiv.org/abs/2504.03598)
 [<button class="button button2">Code</button>](https://peterbaile.github.io/enrichindex/)
 <br><br>
@@ -96,7 +96,7 @@ International Conference on Extending Database Technology (EDBT) 2025, pages 270
 
 **[Making Retrieval-Augmented Language Models Robust to Irrelevant Context.](https://arxiv.org/abs/2310.01558)**   
 Ori Yoran, <u>Tomer Wolfson</u>, Ori Ram, Jonathan Berant.   
-International Conference on Learning Representations (ICLR) 2024.   
+International Conference on Learning Representations (ICLR) 2024.<br>   
 [<button class="button button1">Paper</button>](https://arxiv.org/pdf/2310.01558.pdf)
 [<button class="button button2">Code</button>](https://github.com/oriyor/ret-robust)
 <br><br>
