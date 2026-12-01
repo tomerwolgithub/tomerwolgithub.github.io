@@ -39,6 +39,8 @@ The Second Conference on Language Modeling (COLM) 2025. In press.<br>
 [<button class="button button2">Code</button>](https://peterbaile.github.io/enrichindex/)
 <br><br>
 
+<hr>
+
 # Publications
 
 **[MExAS: Measuring Exhaustive Agentic Search.](https://arxiv.org/abs/2611.41869)**    
